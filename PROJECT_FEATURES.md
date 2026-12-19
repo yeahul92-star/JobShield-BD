@@ -13,3 +13,6 @@ Develop an evidence management feature that allows users to submit supporting do
 ## T-04: Database Design
 Plan how JobShield BD will store and organize user information, job reports, and supporting evidence.
 **Status: Implemented**
+## T-09: Fake Job Advertisement Reporting
+Develop a reporting feature that allows users to report suspicious or potentially fraudulent job advertisements by providing relevant job details, company information, and supporting evidence.
+**Status: Implemented**
