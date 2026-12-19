@@ -1,3 +1,6 @@
+## T-01: Project Planning
+Plan and organize the overall development of JobShield BD: Fake Job Advertisement Reporting and Verification Platform by defining project objectives, scope, target users, team responsibilities, and development activities.
+**Status: Implemented**
 ## T-12: Advertisement Verification
 Allow moderators to review reported job advertisements and decide whether they are genuine or suspicious
 **Status: Implemented**
