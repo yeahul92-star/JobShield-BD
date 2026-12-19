@@ -7,3 +7,15 @@ Prepare user stories to describe the expected functionalities of JobShield BD fr
 ## T-01: Project Planning
 Plan and organize the overall development of JobShield BD: Fake Job Advertisement Reporting and Verification Platform by defining project objectives, scope, target users, team responsibilities, and development activities.
 **Status: Implemented**
+## T-12: Advertisement Verification
+Allow moderators to review reported job advertisements and decide whether they are genuine or suspicious
+**Status: Implemented**
+## T-02: Requirement Analysis
+Identify and analyze the functional and non-functional requirements of JobShield BD based on the needs of job seekers and moderators.
+**Status: Implenmented**
+## T-05: System Design
+Design the overall system architecture and workflow of JobShield BD to define how different system components interact and support the platform's functionalities.
+**Status: Implemented**
+## T-10: Evidence Management
+Develop an evidence management feature that allows users to submit supporting documents, screenshots, and other relevant information with their job advertisement reports. Ensure that moderators can access and review the submitted evidence.
+**Status: Implemented**
