@@ -7,3 +7,6 @@ Identify and analyze the functional and non-functional requirements of JobShield
 ## T-05: System Design
 Design the overall system architecture and workflow of JobShield BD to define how different system components interact and support the platform's functionalities.
 **Status: Implemented**
+## T-10: Evidence Management
+Develop an evidence management feature that allows users to submit supporting documents, screenshots, and other relevant information with their job advertisement reports. Ensure that moderators can access and review the submitted evidence.
+**Status: Implemented**
