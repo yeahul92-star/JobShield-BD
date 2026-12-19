@@ -19,3 +19,6 @@ Design the overall system architecture and workflow of JobShield BD to define ho
 ## T-10: Evidence Management
 Develop an evidence management feature that allows users to submit supporting documents, screenshots, and other relevant information with their job advertisement reports. Ensure that moderators can access and review the submitted evidence.
 **Status: Implemented**
+## T-04: Database Design
+Plan how JobShield BD will store and organize user information, job reports, and supporting evidence.
+**Status: Implemented**
