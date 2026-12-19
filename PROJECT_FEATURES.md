@@ -1,3 +1,15 @@
 ## T-06: UI/UX Design
-## Design an intuitive and user-friendly interface for JobShield BD using Figma, ensuring easy navigation and accessibility for job seekers and moderators.
+Design an intuitive and user-friendly interface for JobShield BD using Figma, ensuring easy navigation and accessibility for job seekers and moderators.
+**Status: Implemented**
+## T-01: Project Planning
+Plan and organize the overall development of JobShield BD: Fake Job Advertisement Reporting and Verification Platform by defining project objectives, scope, target users, team responsibilities, and development activities.
+**Status: Implemented**
+## T-12: Advertisement Verification
+Allow moderators to review reported job advertisements and decide whether they are genuine or suspicious
+**Status: Implemented**
+## T-02: Requirement Analysis
+Identify and analyze the functional and non-functional requirements of JobShield BD based on the needs of job seekers and moderators.
+**Status: Implenmented**
+## T-05: System Design
+Design the overall system architecture and workflow of JobShield BD to define how different system components interact and support the platform's functionalities.
 **Status: Implemented**
