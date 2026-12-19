@@ -4,3 +4,6 @@
 ## T-03: User Story Preparation
 Prepare user stories to describe the expected functionalities of JobShield BD from the perspectives of job seekers and moderators.
 **Status: Implemented**
+## T-13: Report Status Tracking
+Allow users to check the current status of their submitted reports.
+**Status: Implemented**
