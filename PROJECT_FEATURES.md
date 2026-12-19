@@ -7,3 +7,6 @@ Allow moderators to review reported job advertisements and decide whether they a
 ## T-02: Requirement Analysis
 Identify and analyze the functional and non-functional requirements of JobShield BD based on the needs of job seekers and moderators.
 **Status: Implenmented**
+## T-05: System Design
+Design the overall system architecture and workflow of JobShield BD to define how different system components interact and support the platform's functionalities.
+**Status: Implemented**
